@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    color: white;
+    padding: 30px;
+    text-align: center;
+    
+}
+
+header h1 {
+    margin: 0%;
+    font-size: 5em;
+}
+
+body {
+    background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+}
+
+.Informacion {
+   background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+    text-align: center;
+}
+
+.rutina {
+   background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+    text-align: center;
+}
+
+.niveles {
+  background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+    text-align: center;
+}
+
+.foto {
+  background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+    text-align: center;
+}
+
+.imagenes {
+  background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+    text-align: center;
+}
+
+.horario {
+   max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(4px);
+}
+
+body {
+  max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+button {
+  border: none;
+  color: white;
+  padding: 14px 28px;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #0caa4e; 
+  transition: transform 0.3s ease-in-out; 
+}
+button:hover {
+  background-color: #096d0e; 
+}
+button:active {
+  transform: scale(0.9); 
+}
+
+
+
+  

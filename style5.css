@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    color: white;
+    padding: 30px;
+    text-align: center;
+    
+}
+
+header h1 {
+    margin: 0%;
+    font-size: 5em;
+}
+
+body {
+    background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+}
+
+.container {
+    background: url("gym.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    backdrop-filter: brightness(0.7); 
+    text-align: center;
+}
